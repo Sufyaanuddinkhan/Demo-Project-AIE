@@ -79,7 +79,8 @@ img {
 .hero-grid,
 .story-layout,
 .visit-layout,
-.success-layout {
+.success-layout,
+.page-hero {
   display: grid;
   grid-template-columns: 1.3fr 0.7fr;
   gap: 2rem;
@@ -91,7 +92,9 @@ img {
 .visit-image-box,
 .success-image-box,
 .contact-image-box,
-.event-hero-image {
+.event-hero-image,
+.page-hero img,
+.gallery-item {
   background: rgba(255, 255, 255, 0.7);
   border: 1px solid var(--line);
   border-radius: 24px;
@@ -104,7 +107,9 @@ img {
 .visit-image-box img,
 .success-image-box img,
 .contact-image-box img,
-.event-hero-image img {
+.event-hero-image img,
+.page-hero img,
+.gallery-item img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -231,10 +236,21 @@ button:hover {
 }
 
 .feature-grid,
-.event-grid {
+.event-grid,
+.info-grid,
+.gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.5rem;
+}
+
+.gallery-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 2rem;
+}
+
+.gallery-item {
+  min-height: 220px;
 }
 
 .event-hero-image {
@@ -242,7 +258,8 @@ button:hover {
 }
 
 .feature-card,
-.event-card {
+.event-card,
+.page-card {
   padding: 1.7rem;
 }
 
@@ -253,7 +270,9 @@ button:hover {
 .text-panel,
 .info-box,
 .success-box,
-.form-box {
+.form-box,
+.page-card,
+.highlight-box {
   padding: 2rem;
 }
 
@@ -293,6 +312,10 @@ button:hover {
   gap: 2rem;
 }
 
+.highlight-box {
+  margin-top: 2rem;
+}
+
 .contact-image-box {
   margin-top: 1.5rem;
 }
@@ -325,6 +348,13 @@ select:focus {
   outline: 2px solid rgba(45, 106, 79, 0.18);
 }
 
+.mini-list {
+  margin: 1rem 0 0;
+  padding-left: 1.2rem;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
 .site-footer {
   border-top: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.75);
@@ -346,8 +376,11 @@ select:focus {
   .story-layout,
   .visit-layout,
   .success-layout,
+  .page-hero,
   .feature-grid,
   .event-grid,
+  .info-grid,
+  .gallery-grid,
   .form-page {
     grid-template-columns: 1fr;
   }
