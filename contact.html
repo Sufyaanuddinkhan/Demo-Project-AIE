@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Aurora Rooftop</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <div class="logo">Aurora Rooftop</div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="story.html">Our Story</a>
+          <a href="events.html">Events</a>
+          <a href="visit.html">Visit</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-content container form-page">
+      <section class="form-box">
+        <p class="eyebrow">Book a visit</p>
+        <h1>Reserve your rooftop moment</h1>
+        <form action="submit.html" method="get">
+          <label>
+            Full name
+            <input
+              type="text"
+              name="guestName"
+              placeholder="Your name"
+              required
+            />
+          </label>
+          <label>
+            Email address
+            <input
+              type="email"
+              name="guestEmail"
+              placeholder="you@example.com"
+              required
+            />
+          </label>
+          <label>
+            Visit date
+            <input type="date" name="visitDate" required />
+          </label>
+          <label>
+            Number of guests
+            <select name="guestCount">
+              <option value="2">2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+              <option value="5+">5+ guests</option>
+            </select>
+          </label>
+          <button type="submit">Send request</button>
+        </form>
+      </section>
+
+      <section class="form-box">
+        <p class="eyebrow">Stay in bloom</p>
+        <h2>Join our monthly newsletter</h2>
+        <form action="submit.html" method="get">
+          <label>
+            Your email
+            <input
+              type="email"
+              name="newsletterEmail"
+              placeholder="Your email"
+              required
+            />
+          </label>
+          <label>
+            Favorite interest
+            <select name="interest">
+              <option value="workshops">Workshops</option>
+              <option value="seasonal-harvest">Seasonal harvest</option>
+              <option value="events">Special events</option>
+              <option value="volunteering">Volunteering</option>
+            </select>
+          </label>
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="contact-image-box">
+          <img
+            src="assets/contact-bloom.svg"
+            alt="Blooming rooftop illustration"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© 2026 Aurora Rooftop Garden</p>
+        <div>
+          <a href="index.html">Home</a>
+          <a href="events.html">Events</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
